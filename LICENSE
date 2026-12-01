@@ -1,3 +1,56 @@
-Copyright (c) 2026 INSPIRA VENTURES DOO BEOGRAD.
+INSPIRA NETWORK BOOST CLAUDE PLUGIN LICENSE
+Version 1.0 · 1 December 2026
 
-All rights reserved. This package is prepared for authorized internal evaluation. A public distribution license must be approved by INSPIRA VENTURES DOO BEOGRAD before publication.
+Copyright (c) 2026 INSPIRA VENTURES DOO BEOGRAD. All rights reserved.
+
+1. Covered package
+
+This license applies to the Claude plugin files supplied by INSPIRA VENTURES
+DOO BEOGRAD ("Inspira") through this repository or an authorized distribution
+channel. The covered package consists of the plugin manifest, connector
+configuration, workspace skill and accompanying documentation. It grants no
+license to the Network Boost server software, proprietary engines, datasets,
+service credentials, or trademarks.
+
+2. License to users
+
+Inspira grants users who obtain the package through an authorized distribution
+channel a worldwide, non-exclusive, royalty-free, non-transferable license to
+download, install, run and make the copies reasonably necessary to use the
+package in Claude for their personal or internal business purposes. The same
+permission applies to private evaluation expressly authorized by Inspira. Users
+may use the package in an organization workspace for its authorized members
+through Claude's supported controls. Access to the Network Boost service and
+account features is governed separately by the applicable service terms.
+
+3. Anthropic distribution and review
+
+When Inspira makes the package available for review or distribution through
+Anthropic, Inspira authorizes Anthropic, worldwide, on a non-exclusive and
+royalty-free basis, to receive, copy, scan, test and review the package, and to
+host and distribute it and its approved updates through the Anthropic
+directories and services to eligible users. Anthropic may display and
+distribute supplied descriptions and documentation, display the supplied
+branding for identification and promotion of the listing, and collect, use
+and share functional metadata as provided in the applicable Anthropic Software
+Directory Terms. This license preserves any separate rights granted to
+Anthropic under those terms. If the two conflict as to Anthropic's authorized
+activities, the applicable Anthropic Software Directory Terms control.
+
+4. Reserved rights
+
+Except for the permissions above, applicable Anthropic directory rights, or
+rights that applicable law preserves, users may not redistribute, resell,
+sublicense, or publish modified versions of the package without Inspira's
+written permission. Keep this license and the copyright notice with any
+authorized copies. A publicly readable copy of the source does not expand
+these permissions.
+
+5. Warranty and termination
+
+To the extent permitted by applicable law, the package is provided as is,
+without warranties. Mandatory statutory rights remain in effect. A user's
+license terminates upon a material breach of these terms. It does not affect
+separate rights granted to Anthropic under the applicable Directory Terms.
+
+Questions and security reports: https://networkboost.inspirabusiness.com/contact/
