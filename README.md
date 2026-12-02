@@ -13,6 +13,6 @@ Claude Pro supports the plugin with its workspace skill. A separate directory co
 Claude uses the connector to read and save information in the workspace you authorize. The Network Boost server processes and stores workspace data. The plugin contains the workspace skill and connector definition.
 
 - [Product documentation](https://networkboost.inspirabusiness.com/documentation/)
-- [Demo privacy notice](https://networkboost.inspirabusiness.com/privacy-policy/)
-- [Demo terms](https://networkboost.inspirabusiness.com/terms-of-service/)
+- [Privacy policy](https://networkboost.inspirabusiness.com/privacy-policy/)
+- [Terms of service](https://networkboost.inspirabusiness.com/terms-of-service/)
 - [Support](https://networkboost.inspirabusiness.com/contact/)
