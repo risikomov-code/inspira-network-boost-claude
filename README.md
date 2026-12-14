@@ -2,9 +2,9 @@
 
 Use Claude to open your Network Boost workspace, review commercial signals from your imported archive, and prepare campaigns and follow-ups.
 
-## Getting started
+## Usage
 
-Sign in to your Network Boost account and authorize Claude to access your workspace. In a new chat, ask “Open my Network Boost workspace”. Your existing Network Boost account lets you resume saved work. The [Network Boost workspace](https://networkboost.inspirabusiness.com/app#integrations) shows the available options for Claude.
+In a chat, ask “Open my Network Boost workspace” to resume saved work with your Network Boost account.
 
 ## Data and support
 
