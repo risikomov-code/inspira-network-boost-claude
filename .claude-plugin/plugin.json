@@ -1,10 +1,16 @@
 {
   "name": "inspira-network-boost",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Resume business development in your Network Boost workspace. Review conversation evidence, organize campaigns and prepare follow-ups.",
   "author": {
     "name": "INSPIRA VENTURES DOO BEOGRAD"
   },
   "homepage": "https://networkboost.inspirabusiness.com/",
-  "privacyPolicyUrl": "https://networkboost.inspirabusiness.com/privacy-policy/"
+  "privacyPolicyUrl": "https://networkboost.inspirabusiness.com/privacy-policy/",
+  "mcpServers": {
+    "network-boost": {
+      "type": "http",
+      "url": "https://networkboost.inspirabusiness.com/mcp"
+    }
+  }
 }

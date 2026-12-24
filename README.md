@@ -4,7 +4,7 @@ Use Claude to open your Network Boost workspace, review commercial signals from 
 
 ## Usage
 
-In a chat, ask “Open my Network Boost workspace” to resume saved work with your Network Boost account.
+In a chat, ask Claude to open your Network Boost workspace to resume saved work with your Network Boost account.
 
 ## Data and support
 

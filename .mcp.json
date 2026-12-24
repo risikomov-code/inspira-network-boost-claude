@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "network-boost": {
-      "type": "http",
-      "url": "https://networkboost.inspirabusiness.com/mcp"
-    }
-  }
-}
